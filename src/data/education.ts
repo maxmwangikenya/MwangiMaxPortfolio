@@ -2,36 +2,26 @@ import { type ExperienceShowcaseListItemProps } from "@/components/experience/ex
 
 export const EDUCATION: ExperienceShowcaseListItemProps[] = [
   {
-    title: "Bachelor Of Science In Computer Science",
+    title: "Boot Camp in Software Engineering",
     organisation: {
-      name: "Masinde Muliro University of Science and Technology",
-      href: "https://www.mmust.ac.ke/",
+      name: "Moringa School",
+      href: "https://moringaschool.com/",
     },
-    date: "2017-2021",
-    location: "Kakamega, Kenya",
+    date: "2023-2023",
+    location: "Nairobi, Kenya",
     description:
       "Relevant courses included Data Structures and Algorithms, Web Design, Cloud Computing, Artificial Neural Network and Database Management.",
   },
   {
-    title: "Certified Cloud Practitioner",
+    title: "Diploma in Civil Engineering",
     organisation: {
-      name: "AWS Restart Program",
-      href: "https://aws.amazon.com/training/restart/",
+      name: "Kenya Technical Trainers college",
+      href: "https://www.kstvet.ac.ke/",
     },
-    date: "Jan 2025 - April 2025",
-    location: "Remote",
+    date: "Jan 2017 - Nov 2019",
+    location: "Nairobi, Kenya",
     description:
-      "Completed a comprehensive training program focused on cloud computing fundamentals, AWS services, and best practices. Gained hands-on experience with AWS tools and technologies, preparing for a career in cloud solutions.",
+      "Completed a comprehensive training program focused on construction, roads and building works. Gained hands-on experience with ArchiCard and AutoCard, preparing for a career in construction.",
   },
-  {
-    title: "Certified in Cybersecurity",
-    organisation: {
-      name: "ISC2",
-      href: "https://www.isc2.org/Certifications/Cybersecurity-Entry-Level",
-    },
-    date: "March 2025 - June 2025",
-    location: "Remote",
-    description:
-      "Completed a foundational course in cybersecurity, covering essential concepts such as network security, risk management, and incident response. Developed skills to identify and mitigate cybersecurity threats, preparing for a career in the field.",
-  },
+
 ];

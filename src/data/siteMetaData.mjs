@@ -1,8 +1,8 @@
 export const siteMetadata = {
-  title: "Lawrence Thindi portfolio",
-  author: "Lawrence Thindi",
-  headerTitle: "Lawrence Thindi",
-  description: "Frontend and Reactjs developer",
+  title: "Max Mahinda portfolio",
+  author: "Max Mahinda",
+  headerTitle: "Max Mahinda",
+  description: "Full Stack Software Engineering",
   language: "en-us",
   theme: "dark",
   siteName: "thindi.vercel.app",

@@ -10,12 +10,12 @@ export default function About() {
   return (
     <>
       <NextSeo
-        title="About Lawrence Thindi | Software Developer"
-        description="Learn more about Lawrence Thindi, a dedicated Software Developer with 4+ years of experience. Discover the journey, skills, and passion that drive me to create innovative and user-friendly web solutions."
+        title="About Max Mahinda | Software Engineer"
+        description="Learn more about Max Mahinda, a dedicated Software Developer with 3+ years of experience. Discover the journey, skills, and passion that drive me to create innovative and user-friendly web solutions."
         canonical={`${siteMetadata.siteUrl}/about`}
         openGraph={{
           url: `${siteMetadata.siteUrl}/about`,
-          title: "Learn About Lawrence Thindi - Software Developer",
+          title: "Learn About Max Mahinda - Software Developer",
           description:
             "Dive into the story of Lawrence Thindi, a Software Developer. Uncover the experiences, skills, and passion that fuel a commitment to delivering exceptional web solutions.",
           images: [
