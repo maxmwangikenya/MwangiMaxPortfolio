@@ -7,7 +7,7 @@ import FadeUp from "@/animation/fade-up";
 import FadeRight from "@/animation/fade-right";
 // import heroProfileImg from "@/public/images/heroProfile.png";
 import DuotoneImage from "./duotone-image";
-import profile from "@/public/images/profile.png";
+import PHOTO_1 from "@/public/images/PHOTO_1.png";
 
 export default function AboutHero() {
   return (
@@ -16,7 +16,7 @@ export default function AboutHero() {
         <AnimatePresence>
           <FadeUp key="hero-image" duration={0.6}>
             <DuotoneImage
-              src={profile}
+              src={PHOTO_1}
               width={100}
               height={100}
               className="h-auto w-full px-0 xl:px-16"
@@ -32,7 +32,7 @@ export default function AboutHero() {
         <AnimatePresence>
           <FadeUp key="title-greeting" duration={0.6}>
             <h1 className="text-6xl font-bold text-accent sm:text-7xl md:text-6xl lg:text-5xl xl:text-7xl">
-              Hi, I&apos;m Lawrence Thindi
+              Hi, I&apos;m Max Mahinda
             </h1>
           </FadeUp>
           <FadeUp key="description-1" duration={0.6} delay={0.2}>
@@ -48,7 +48,7 @@ export default function AboutHero() {
               <Link href="/projects" className="underline underline-offset-4">
                 <span className="text-accent">projects</span>
               </Link>{" "}
-              showcasing my expertise in Reactjs, Nextjs, Javascript, Typescript
+              showcasing my expertise in Reactjs, Nextjs, Javascript, RubyOnRails
               and web development.
             </p>
           </FadeUp>

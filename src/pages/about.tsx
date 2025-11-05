@@ -17,11 +17,11 @@ export default function About() {
           url: `${siteMetadata.siteUrl}/about`,
           title: "Learn About Max Mahinda - Software Developer",
           description:
-            "Dive into the story of Lawrence Thindi, a Software Developer. Uncover the experiences, skills, and passion that fuel a commitment to delivering exceptional web solutions.",
+            "Dive into the story of Max Mahinda, a Software Developer. Uncover the experiences, skills, and passion that fuel a commitment to delivering exceptional web solutions.",
           images: [
             {
               url: `${siteMetadata.siteUrl}${siteMetadata.twitterImage}`,
-              alt: "Lawrence Thindi - Portfolio Image",
+              alt: "Max Mahinda - Portfolio Image",
             },
           ],
           siteName: siteMetadata.siteName,
@@ -34,7 +34,7 @@ export default function About() {
           {
             property: "keywords",
             content:
-              "Software Developer portfolio, Software Developer, React Developer, Frontend Developer, Web Developer, JavaScript, HTML, CSS, Professional Journey, Skills, Passion for Web Development",
+              "Software Developer portfolio, Software Developer, React Developer, Frontend Developer, Backend Developer, Web Developer, JavaScript, HTML, CSS, Professional Journey, Skills, Passion for Web Development",
           },
         ]}
       />

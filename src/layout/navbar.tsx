@@ -45,10 +45,10 @@ export default function Navbar(props: NavbarProps) {
         <nav className="hidden items-center gap-2 rounded-full px-2 py-2 shadow-md ring-1 ring-zinc-200 backdrop-blur-md dark:ring-accent/50 md:flex">
           <ul className="flex gap-2 text-sm font-medium">
             {props.routes.map((_link, index) => {
-              // Check if this is the Resume link (by title or href)
+              // Check if this is the  link (by title or href)
               const isResume =
-                _link.title.toLowerCase() === "resume" ||
-                _link.href.toLowerCase().includes("resume");
+                _link.title.toLowerCase() === "resume1" ||
+                _link.href.toLowerCase().includes("resume1");
 
               return (
                 <li
@@ -57,7 +57,7 @@ export default function Navbar(props: NavbarProps) {
                 >
                   {isResume ? (
                     <a
-                      href="/resume.pdf"
+                      href="/resume1.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
                       download
