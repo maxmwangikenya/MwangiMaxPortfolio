@@ -48,8 +48,8 @@ export default function AboutHero() {
               <Link href="/projects" className="underline underline-offset-4">
                 <span className="text-accent">projects</span>
               </Link>{" "}
-              showcasing my expertise in Reactjs, Nextjs, Javascript, RubyOnRails
-              and web development.
+              showcasing my expertise in Reactjs, Nextjs, Javascript,
+              RubyOnRails and web development.
             </p>
           </FadeUp>
           <FadeRight

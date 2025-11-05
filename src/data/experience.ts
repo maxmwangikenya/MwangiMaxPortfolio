@@ -21,6 +21,6 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     date: "sep 2023 - aug 2024",
     location: "Onsite",
     description:
-"I gained practical experience designing and implementing RESTful APIs, developing responsive and aesthetically pleasing user interfaces, and architecting scalable web solutions."
-  }
+      "I gained practical experience designing and implementing RESTful APIs, developing responsive and aesthetically pleasing user interfaces, and architecting scalable web solutions.",
+  },
 ];

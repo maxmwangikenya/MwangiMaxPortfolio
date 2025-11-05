@@ -22,7 +22,6 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
       DARK: "/images/projects/hrms1.png",
     },
   },
-  // GovAuth removed from PROJECT_SHOWCASE
 ];
 
 export const PROJECTS_CARD: ProjectCardProps[] = [
@@ -30,40 +29,22 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     name: "CarbonEdge",
     favicon: "/images/projects/logos/kanban.ico",
     imageUrl: [
-      "/images/projects/carbonEdgeproject.png",
+      "/images/projects/carbonEdgeprodject.png",
       "/images/projects/carbonEdgeproject1.png",
     ],
     description:
       "A comprehensive carbon footprint tracking and management platform that helps organizations monitor, analyze, and reduce their environmental impact.",
     sourceCodeHref: "https://github.com/maxmahinda/carbonedge",
     liveWebsiteHref: "https://www.carbonedgeadvisory.com/",
-    tags: [
-      "Reactjs",
-      "Nextjs",
-      "MongoDB",
-      "Nodejs",
-      "Express",
-      "Tailwindcss",
-    ],
   },
   {
     name: "HRMS",
     favicon: "/images/projects/logos/jsontree.ico",
-    imageUrl: [
-      "/images/projects/hrms.png",
-      "/images/projects/hrms1.png",
-    ],
+    imageUrl: ["/images/projects/hrms.png", "/images/projects/hrms1.png"],
     description:
       "A full-featured Human Resource Management System for managing employee records, attendance, payroll, and performance tracking.",
-    sourceCodeHref: "https://github.com/maxmwangikenya/schoolManagmentSystemBaobab",
+    sourceCodeHref:
+      "https://github.com/maxmwangikenya/schoolManagmentSystemBaobab",
     liveWebsiteHref: "https://school-managment-system-baobab.vercel.app/",
-    tags: [
-      "Reactjs",
-      "Ruby on Rails",
-      "PostgreSQL",
-      "Redux",
-      "Tailwindcss",
-    ],
   },
-  // GovAuth removed from PROJECTS_CARD
 ];

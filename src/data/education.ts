@@ -23,5 +23,4 @@ export const EDUCATION: ExperienceShowcaseListItemProps[] = [
     description:
       "Completed a comprehensive training program focused on construction, roads and building works. Gained hands-on experience with ArchiCard and AutoCard, preparing for a career in construction.",
   },
-
 ];
